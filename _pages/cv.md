@@ -11,21 +11,21 @@ redirect_from:
 
 Education
 ======
-* Ph.D. in Computer Science, Hong Kong University of Science and Technology, 2024 – Present
+* Ph.D. in Computer Science (2024-Present), Hong Kong University of Science and Technology
   * HKUST NLP Group
   * Supervisor: Professor Junxian He
-* B.Eng., Shanghai Jiao Tong University, 2020 – 2024
+* B.Eng. (2020-2024), Shanghai Jiao Tong University
   * Graduated in June 2024
   * Previously advised by Professor Junxian He
 
 Research Experience
 ======
-* February 2025 – Present: Research Intern
+* February 2025 - Present: Research Intern
   * MINIMAX
-* June 2024 – September 2024: Research Intern
+* June 2024 - September 2024: Research Intern
   * Tencent WXG
   * Advisor: Zifei Shan
-* June 2023 – December 2023: Research Intern
+* June 2023 - December 2023: Research Intern
   * Shanghai AI Lab
   * Advisor: Prof. Yu Cheng
 
