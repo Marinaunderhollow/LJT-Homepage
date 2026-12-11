@@ -45,4 +45,4 @@ Publications
 
 Honors and Awards
 ======
-* Zhiyuan Scholarship, Shanghai Jiao Tong University
+* Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
